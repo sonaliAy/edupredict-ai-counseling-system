@@ -69,6 +69,20 @@
       "passwordResetRequired": false,
       "createdAt": "2026-09-08T13:23:42.507Z",
       "lastLogin": "2026-09-08T13:23:42.507Z"
+    },
+    {
+      "id": "EP-STUDENT-975",
+      "name": "Marcus Thorne",
+      "email": "sonalijaiswals2005@gmail.com",
+      "password": "password123",
+      "role": "student",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "department": "Data Science",
+      "status": "active",
+      "isLocked": false,
+      "passwordResetRequired": false,
+      "createdAt": "2026-11-28T09:27:36.637Z",
+      "lastLogin": "2026-11-28T09:27:36.637Z"
     }
   ],
   "students": [
